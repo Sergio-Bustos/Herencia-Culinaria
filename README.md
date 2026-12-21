@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.jpg" width="150" alt="Logo de Herencia Culinaria">
+<img src="resources/images/logo.jpg" width="150" alt="Logo de Herencia Culinaria">
 
 # Herencia Culinaria
 
@@ -89,11 +89,11 @@ git clone https://github.com/Sergio-Bustos/Herencia-Culinaria
 cd Herencia-Culinaria
 ```
 
-Después, abre `index.html` con doble clic. Si prefieres un servidor local:
+Después, abre `frontend/html/index.html` con doble clic. Si prefieres un servidor local:
 
 ```bash
 python -m http.server 8000
-# y visita http://localhost:8000
+# y visita http://localhost:8000/frontend/html/
 ```
 
 ---
@@ -102,10 +102,10 @@ python -m http.server 8000
 
 | Quiero cambiar... | Dónde |
 |---|---|
-| Textos, productos y precios de la carta | `index.html` |
-| Número de WhatsApp | `index.html` (enlaces `wa.me`) y `script.js` (constante del teléfono) |
-| Colores, tipografía y diseño | `styles.css` |
-| Fotos | Reemplaza los `.jpg` conservando el mismo nombre |
+| Textos, productos y precios de la carta | `frontend/html/index.html` |
+| Número de WhatsApp | `frontend/html/index.html` (enlaces `wa.me`) y `frontend/js/script.js` (constante del teléfono) |
+| Colores, tipografía y diseño | `frontend/css/styles.css` |
+| Fotos | Reemplaza los archivos de `resources/images/` conservando el mismo nombre |
 
 ---
 
@@ -113,12 +113,18 @@ python -m http.server 8000
 
 ```
 Herencia-Culinaria/
-├── index.html        # Toda la página: portal, carta, promo, novedades, nosotros, contacto
-├── styles.css        # Diseño
-├── script.js         # Pedido, filtros, sonido, animaciones
-├── *.jpg / *.png     # Fotos de productos, pósters, logo y favicon
-├── *.wav             # Sonido de clic y de cocina
-└── font_*.woff2      # Tipografías incluidas (funciona sin conexión a Google Fonts)
+├── frontend/
+│   ├── html/
+│   │   └── index.html       # Página: portal, carta, promo, novedades y contacto
+│   ├── css/
+│   │   └── styles.css       # Diseño adaptable
+│   └── js/
+│       └── script.js        # Pedido, filtros, sonidos y animaciones
+├── resources/
+│   ├── images/              # Fotos, pósters, marca, logo y favicons
+│   ├── fonts/               # Tipografías locales (sin conexión a Google Fonts)
+│   └── sounds/              # Sonidos de clic y de cocina
+└── README.md
 ```
 
 ---
