@@ -89,11 +89,11 @@ git clone https://github.com/Sergio-Bustos/Herencia-Culinaria
 cd Herencia-Culinaria
 ```
 
-Después, abre `frontend/html/index.html` con doble clic. Si prefieres un servidor local:
+Después, abre `index.html` en la raíz del proyecto con doble clic. Si prefieres un servidor local:
 
 ```bash
 python -m http.server 8000
-# y visita http://localhost:8000/frontend/html/
+# y visita http://localhost:8000/
 ```
 
 ---
@@ -102,8 +102,8 @@ python -m http.server 8000
 
 | Quiero cambiar... | Dónde |
 |---|---|
-| Textos, productos y precios de la carta | `frontend/html/index.html` |
-| Número de WhatsApp | `frontend/html/index.html` (enlaces `wa.me`) y `frontend/js/script.js` (constante del teléfono) |
+| Textos, productos y precios de la carta | `index.html` |
+| Número de WhatsApp | `index.html` (enlaces `wa.me`) y `frontend/js/script.js` (constante del teléfono) |
 | Colores, tipografía y diseño | `frontend/css/styles.css` |
 | Fotos | Reemplaza los archivos de `resources/images/` conservando el mismo nombre |
 
@@ -113,9 +113,8 @@ python -m http.server 8000
 
 ```
 Herencia-Culinaria/
+├── index.html              # Página: portal, carta, promo, novedades y contacto
 ├── frontend/
-│   ├── html/
-│   │   └── index.html       # Página: portal, carta, promo, novedades y contacto
 │   ├── css/
 │   │   └── styles.css       # Diseño adaptable
 │   └── js/
